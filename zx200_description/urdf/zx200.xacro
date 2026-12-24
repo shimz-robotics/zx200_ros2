@@ -24,7 +24,7 @@
 
 		<collision>
 			<geometry>
-				<mesh filename="package://zx200_description/meshes/zx200-crawler.dae"/>
+				<mesh filename="package://zx200_description/meshes/collision/zx200-crawler.stl"/>
 			</geometry>
 		</collision>
 
@@ -56,7 +56,7 @@
 		<collision>
 			<origin xyz="0 0 0"/>
 			<geometry>
-				<mesh filename="package://zx200_description/meshes/zx200-body.dae"/>
+				<mesh filename="package://zx200_description/meshes/collision/zx200-body.stl"/>
 			</geometry>
 		</collision>
 
@@ -93,7 +93,7 @@
 		<collision>
 			<origin xyz="0 0 0"/>
 			<geometry>
-				<mesh filename="package://zx200_description/meshes/zx200-boom.dae"/>
+				<mesh filename="package://zx200_description/meshes/collision/zx200-boom.stl"/>
 			</geometry>
 		</collision>
 
@@ -129,7 +129,7 @@
 		<collision>
 			<origin xyz="0 0 0"/>
 			<geometry>
-				<mesh filename="package://zx200_description/meshes/zx200-arm.dae"/>
+				<mesh filename="package://zx200_description/meshes/collision/zx200-arm.stl"/>
 			</geometry>
 		</collision>
 
@@ -166,7 +166,7 @@
 		<collision>
 			<origin xyz="0 0 0"/>
 			<geometry>
-				<mesh filename="package://zx200_description/meshes/zx200-bucket.dae"/>
+				<mesh filename="package://zx200_description/meshes/collision/zx200-bucket.stl"/>
 			</geometry>
 		</collision>
 
